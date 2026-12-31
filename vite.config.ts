@@ -11,8 +11,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icon.svg'],
       manifest: {
-        name: 'Life Digital — Ruang Pribadimu',
-        short_name: 'Life Digital',
+        name: 'MyDay — Atur Harimu dengan Tenang',
+        short_name: 'MyDay',
         description:
           'Atur agenda, kebiasaan, keuangan, jurnal, dan target hidupmu dalam satu aplikasi ungu soft yang tersinkronisasi.',
         theme_color: '#8B6CE8',

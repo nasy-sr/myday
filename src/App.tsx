@@ -91,7 +91,7 @@ export function App() {
             <Sparkles className="h-5 w-5" />
           </div>
           <div>
-            <h1 className="text-base font-extrabold tracking-tight text-[#2A223D]">Life Digital</h1>
+            <h1 className="text-base font-extrabold tracking-tight text-[#2A223D]">MyDay</h1>
             <p className="text-[11px] font-medium text-[#8B6CE8]">Soft Purple Edition</p>
           </div>
         </div>
@@ -166,7 +166,7 @@ export function App() {
               <Sparkles className="h-4 w-4" />
             </div>
             <div>
-              <h1 className="text-sm font-extrabold text-[#2A223D]">Life Digital</h1>
+              <h1 className="text-sm font-extrabold text-[#2A223D]">MyDay</h1>
               <p className="text-[10px] font-medium text-[#8B6CE8]">
                 {data.isCloud ? 'Tersinkronisasi' : 'Mode Lokal'}
               </p>

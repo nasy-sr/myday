@@ -87,7 +87,7 @@ function getDefaultData(): LocalStore {
         date: today,
         mood: 'tenang',
         gratitude: 'Bersyukur hari ini bisa mulai menata hidup lebih rapi.',
-        content: 'Mulai pakai Life Digital versiku sendiri dengan tema ungu soft yang adem di mata.',
+        content: 'Mulai pakai MyDay versiku sendiri dengan tema ungu soft yang adem di mata.',
         createdAt: new Date().toISOString(),
       },
     ],

@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="public/icon.svg" width="96" alt="Ikon Aplikasi Life Digital" />
+  <img src="public/icon.svg" width="96" alt="Ikon Aplikasi MyDay" />
 </p>
 
-<h1 align="center">Life Digital</h1>
+<h1 align="center">MyDay</h1>
 
 <p align="center">
-  <strong>Ruang produktivitas pribadi bernuansa ungu soft — atur agenda, kebiasaan, keuangan, jurnal, dan target hidupmu dari HP Android maupun Web Laptop dalam satu data yang saling terhubung.</strong>
+  <strong>Ruang harian pribadi bernuansa ungu soft — atur agenda, kebiasaan, keuangan, jurnal, dan target hidupmu dari HP Android maupun Web Laptop dalam satu data yang saling terhubung.</strong>
 </p>
 
 <p align="center">
@@ -16,9 +16,9 @@
 
 ---
 
-## Kenapa pakai Life Digital?
+## Kenapa pakai MyDay?
 
-Sering merasa catatan agenda, pengeluaran, kebiasaan baik, dan jurnal tersebar di banyak aplikasi berbeda? **Life Digital** menyatukan semuanya dalam satu ruang pribadi yang tenang, estetik bernuansa **ungu soft (*lavender & lilac*)**, dan langsung sinkron antara HP Android dan browser laptop.
+Sering merasa catatan agenda, pengeluaran, kebiasaan baik, dan jurnal tersebar di banyak aplikasi berbeda? **MyDay** menyatukan semuanya dalam satu ruang pribadi yang tenang, estetik bernuansa **ungu soft (*lavender & lilac*)**, dan langsung sinkron antara HP Android dan browser laptop.
 
 - **Satu akun untuk HP Android & Web Laptop** — Catat di HP saat di luar, lanjutkan atau pantau dari browser laptop tanpa perlu kirim ulang data.
 - **Install langsung di Android (PWA)** — Tanpa ribet instalasi berat; cukup buka dari Chrome Android dan ketuk *Tambahkan ke Layar Utama*, tampil layar penuh layaknya aplikasi Android.
@@ -76,7 +76,7 @@ npm run dev
 ---
 
 <p align="center">
-  Suka dengan Life Digital? Beri bintang ⭐ di repositori ini:
+  Suka dengan MyDay? Beri bintang ⭐ di repositori ini:
   <a href="https://github.com/nasy-sr/life-digital-app">github.com/nasy-sr/life-digital-app</a>
 </p>
 
