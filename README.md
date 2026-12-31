@@ -77,7 +77,7 @@ npm run dev
 
 <p align="center">
   Suka dengan MyDay? Beri bintang ⭐ di repositori ini:
-  <a href="https://github.com/nasy-sr/life-digital-app">github.com/nasy-sr/life-digital-app</a>
+  <a href="https://github.com/nasy-sr/myday">github.com/nasy-sr/myday</a>
 </p>
 
 <p align="center">
